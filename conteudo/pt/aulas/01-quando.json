@@ -221,7 +221,7 @@
         { "t": "Anthropic: How we built our multi-agent research system (13/06/2025)", "href": "https://www.anthropic.com/engineering/multi-agent-research-system", "icone": "lupa" },
         { "t": "Claude Code: comparar subagentes, agent view, agent teams e workflows", "href": "https://code.claude.com/docs/en/agents", "icone": "camadas" },
         { "t": "Skill arquiteto-de-execucao (matriz e limites operacionais)", "href": "https://github.com/linnoff88-dev/agenteexecuta", "icone": "arquivo" },
-        { "t": "Curso 0 da formaçêo: o loop em cinco peças", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "seta" }
+        { "t": "Curso 0 da formaçêo: o loop em cinco peças", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/", "icone": "seta" }
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "loop-r-eng-multiagente-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/arckhe-/",
+  "url": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/",
   "nome": "Multiagente e Orquestraçêo",
   "sub": "Formaçêo LOOP-R Engenharia · curso 3",
   "volta": {
@@ -13,7 +13,7 @@
     "t": "ARCKHÉ Agent Runtime (código aberto)",
     "texto": "Time de três papéis, verificador de critérios, ponte para o Codex e guarda de colisêo. As aulas usam um clone dele, kit 0.3.0.",
     "link": "Abrir o guia do kit",
-    "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/guia/"
   },
   "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formaçêo LOOP-R Engenharia, curso 3 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/loop-r-engenharia/\">eventos.ARCKHÉ.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime\">ARCKHÉ-agent-runtime no GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {
@@ -23,7 +23,7 @@
       "mp4": "https://github.com/linnoff88-dev/agente-claude-codex/releases/download/video-v1.0.0/contexto-portatil-pt-16x9.mp4",
       "vtt": "assets/vtt/claude-codex.vtt",
       "poster": "assets/img/claude-codex-video.jpg",
-      "pagina": "https://linnoff88-dev.github.io/arckhe-/videos/"
+      "pagina": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/videos/"
     }
   },
   "inicio": {
@@ -63,42 +63,42 @@
           "rot": "Curso 0",
           "t": "Base: anatomia do loop",
           "l": "As cinco peças, o harness, os motores de loop, o LOOP-R, critério de pronto de 0 a 4 e tetos.",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/",
           "img": "assets/img/cursos/base.jpg"
         },
         {
           "rot": "Curso 1",
           "t": "Verificaçêo e evals",
           "l": "Avaliador separado e cético, testes congelados, reward hacking, conjunto de ouro e juiz calibrado.",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/",
           "img": "assets/img/cursos/verificacao.jpg"
         },
         {
           "rot": "Curso 2",
           "t": "Execuçêo longa",
           "l": "O kit de sete arquivos, goal.md nível 3+, contexto em faixas, handoff, loop headless e mediçêo.",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/",
           "img": "assets/img/cursos/execucao-longa.jpg"
         },
         {
           "rot": "Curso 3 · você está aqui",
           "t": "Multiagente e orquestraçêo",
           "l": "Quando nêo usar, subagentes, gerador × avaliador, worktrees, filas e o time Claude + Codex.",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/",
           "img": "assets/img/cursos/multiagente.jpg"
         },
         {
           "rot": "Curso 4",
           "t": "Segurança do loop autônomo",
           "l": "Tríade letal, Regra de Dois, injeçêo pelo conteúdo lido, hooks de guarda e sandbox.",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/",
           "img": "assets/img/cursos/seguranca.jpg"
         },
         {
           "rot": "Curso 5",
           "t": "O loop que aprende",
           "l": "Hipótese com número, experimento, promoçêo e rollback, lições e o risco de otimizar contra o medidor.",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/",
           "img": "assets/img/cursos/aprende.jpg"
         }
       ]

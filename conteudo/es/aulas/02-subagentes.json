@@ -149,7 +149,7 @@
           },
           {
             "rot": "Trampa: el revisor del kit escribe",
-            "html": "<p>El verificador marcó <code>revisor · … · escreve: sim</code>. El archivo del kit dice \"Nêo altere arquivos\", pero la lista de herramientas incluye <code>Bash</code>, y Bash graba. La instrucción es un pedido al modelo; la lista de herramientas es el seguro.</p><pre>revisor · tools: Read, Bash, Grep, Glob · model: haiku · escreve: sim</pre><p>El revisor necesita Bash para ejecutar los criterios. Para que no grabe de verdad, la salida es sandbox (clase 5) o una regla de permiso; la protección contra borrar y escribir es tema del <a href=\"https://linnoff88-dev.github.io/arckhe-/es/\">curso 4</a>. Y la llamada real sin <code>&lt; /dev/null</code> espera 3 s por el stdin y avisa: <code>Warning: no stdin data received in 3s</code>.</p>"
+            "html": "<p>El verificador marcó <code>revisor · … · escreve: sim</code>. El archivo del kit dice \"Nêo altere arquivos\", pero la lista de herramientas incluye <code>Bash</code>, y Bash graba. La instrucción es un pedido al modelo; la lista de herramientas es el seguro.</p><pre>revisor · tools: Read, Bash, Grep, Glob · model: haiku · escreve: sim</pre><p>El revisor necesita Bash para ejecutar los criterios. Para que no grabe de verdad, la salida es sandbox (clase 5) o una regla de permiso; la protección contra borrar y escribir es tema del <a href=\"https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/es/\">curso 4</a>. Y la llamada real sin <code>&lt; /dev/null</code> espera 3 s por el stdin y avisa: <code>Warning: no stdin data received in 3s</code>.</p>"
           }
         ]
       }
@@ -270,7 +270,7 @@
         },
         {
           "t": "Curso 2 de la formación: el costo de contexto en una sesión larga",
-          "href": "https://linnoff88-dev.github.io/arckhe-/es/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/es/",
           "icone": "seta"
         }
       ]

@@ -246,10 +246,10 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "Curso Filas (do-chat-ao-agente): a fila durável com ARCKHÉccbot", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "fila" },
+        { "t": "Curso Filas (do-chat-ao-agente): a fila durável com ARCKHÉccbot", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/", "icone": "fila" },
         { "t": "fila-caseira.sh no jornada-agentes", "href": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/ferramentas/fila-caseira.sh", "icone": "terminal" },
         { "t": "colisao.mjs (guarda de colisêo do runtime)", "href": "https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime/blob/main/runtime/mods/runtime-guarda/hooks/colisao.mjs", "icone": "cadeado" },
-        { "t": "Curso 4 da formaçêo: hooks como guarda", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "escudo" }
+        { "t": "Curso 4 da formaçêo: hooks como guarda", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/", "icone": "escudo" }
       ]
     }
   ]

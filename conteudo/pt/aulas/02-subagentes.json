@@ -128,7 +128,7 @@
           },
           {
             "rot": "Pegadinha: o revisor do kit escreve",
-            "html": "<p>O conferidor marcou <code>revisor · … · escreve: sim</code>. O arquivo do kit diz \"Nêo altere arquivos\", mas a lista de ferramentas inclui <code>Bash</code>, e Bash grava. A instruçêo é um pedido ao modelo; a lista de ferramentas é a trava.</p><pre>revisor · tools: Read, Bash, Grep, Glob · model: haiku · escreve: sim</pre><p>O revisor precisa de Bash para rodar os critérios. Para ele nêo gravar de fato, a saída é sandbox (aula 5) ou regra de permissêo; guarda contra apagar e escrever é assunto do <a href=\"https://linnoff88-dev.github.io/arckhe-/\">curso 4</a>. E a chamada real sem <code>&lt; /dev/null</code> espera 3 s pelo stdin e avisa: <code>Warning: no stdin data received in 3s</code>.</p>"
+            "html": "<p>O conferidor marcou <code>revisor · … · escreve: sim</code>. O arquivo do kit diz \"Nêo altere arquivos\", mas a lista de ferramentas inclui <code>Bash</code>, e Bash grava. A instruçêo é um pedido ao modelo; a lista de ferramentas é a trava.</p><pre>revisor · tools: Read, Bash, Grep, Glob · model: haiku · escreve: sim</pre><p>O revisor precisa de Bash para rodar os critérios. Para ele nêo gravar de fato, a saída é sandbox (aula 5) ou regra de permissêo; guarda contra apagar e escrever é assunto do <a href=\"https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/\">curso 4</a>. E a chamada real sem <code>&lt; /dev/null</code> espera 3 s pelo stdin e avisa: <code>Warning: no stdin data received in 3s</code>.</p>"
           }
         ]
       }
@@ -206,7 +206,7 @@
         { "t": "Claude Code: Create custom subagents (doc oficial)", "href": "https://code.claude.com/docs/en/sub-agents", "icone": "arquivo" },
         { "t": "Anthropic: Effective context engineering for AI agents (29/09/2025)", "href": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents", "icone": "lupa" },
         { "t": "O time de três papéis do kit (.claude/agents)", "href": "https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime/tree/main/.claude/agents", "icone": "robo" },
-        { "t": "Curso 2 da formaçêo: o custo de contexto numa sessêo longa", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "seta" }
+        { "t": "Curso 2 da formaçêo: o custo de contexto numa sessêo longa", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/", "icone": "seta" }
       ]
     }
   ]

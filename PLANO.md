@@ -21,7 +21,7 @@ Fora do escopo (dono em outro curso): critério de pronto e avaliador cético a 
 Simulaçêo: `simfila` na aula 6 (interromper e retomar; uma tarefa falha na 1ª execuçêo).
 Vídeo publicado: "Claude e Codex com o mesmo contexto" (7 min 36 s, só PT) na aula 7.
 Imagens: capa + inicio + 8 heroes pelo Codex (uma por vez), sem texto; cartões dos 6 cursos reaproveitados do curso 0.
-Próximo curso da ordem: `https://linnoff88-dev.github.io/arckhe-/` (curso 4; ainda nêo publicado em 19/10).
+Próximo curso da ordem: `https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/` (curso 4; ainda nêo publicado em 19/10).
 
 Achados nas fontes (nêo alteradas):
 - `jornada-agentes/ferramentas/fila-caseira.sh`: duas cópias na mesma pasta executam cada tarefa duas vezes (o `mv` que falha nêo pula a tarefa, e a retomada de uma cópia devolve à entrada o que a outra está rodando). Contorno ensinado: `flock -n`.

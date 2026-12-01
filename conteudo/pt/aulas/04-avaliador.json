@@ -217,7 +217,7 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "Curso 1 da formaçêo: Verificaçêo e evals (como escrever o avaliador)", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "check" },
+        { "t": "Curso 1 da formaçêo: Verificaçêo e evals (como escrever o avaliador)", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/", "icone": "check" },
         { "t": "Receita R2: time de três papéis", "href": "https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime/blob/main/runtime/receitas/R2-time-tres-papeis.md", "icone": "robo" },
         { "t": "verificar.mjs (26 linhas, leia inteiro)", "href": "https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime/blob/main/runtime/scripts/verificar.mjs", "icone": "terminal" },
         { "t": "Anthropic: harness design para apps de longa duraçêo (24/03/2026)", "href": "https://anthropic.com/engineering/harness-design-long-running-apps", "icone": "lupa" }
