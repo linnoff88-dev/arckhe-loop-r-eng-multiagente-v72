@@ -1,7 +1,7 @@
 # PLANO — Multiagente e Orquestração (Formação LOOP-R Engenharia, curso 3 de 6) · 19/10/2026
 
 Versões em que tudo foi rodado: Claude Code **2.1.303**, Codex CLI **0.163.0**, Node 24, bash, git. Docs oficiais lidas em 19/10/2026: Claude Code `sub-agents`, `agents` (comparação), `agent-teams`, `worktrees`, `agent-view`; Codex `cli/reference`; Anthropic "How we built our multi-agent research system" (13/06/2025).
-Projeto de treino do aluno: um clone de `linnoff88-dev/arckhe-inema-agent-runtime` (kit 0.3.0, commit 5cb431b) em `~/treino-multi` — traz o time de três papéis, o `verificar.mjs`, a ponte `codex-exec.sh` e o `colisao.mjs`. A fila caseira vem de `linnoff88-dev/jornada-agentes`.
+Projeto de treino do aluno: um clone de `linnoff88-dev/arckhe-ARCKHÉ-agent-runtime` (kit 0.3.0, commit 5cb431b) em `~/treino-multi` — traz o time de três papéis, o `verificar.mjs`, a ponte `codex-exec.sh` e o `colisao.mjs`. A fila caseira vem de `linnoff88-dev/jornada-agentes`.
 Saídas de terminal com selo "real": capturadas em 19/10/2026 no scratchpad com os mesmos blocos das aulas (agente falso por variável ou por PATH; `TMPDIR` aponta a pasta de ensaio). Três chamadas reais pela assinatura: subagente explorador (aula 2), gerador Claude (aula 4) e revisão pelo Codex (aula 7).
 Números: só do post da Anthropic (4× e 15× tokens; 90,2% na avaliação interna de pesquisa deles) e das docs (qualitativo: "significativamente mais tokens"). Não há medição local de multiagente; os tempos dos ensaios são de agente falso (sleep) e servem só para ver o paralelismo.
 
