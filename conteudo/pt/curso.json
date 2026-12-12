@@ -15,7 +15,7 @@
     "link": "Abrir o guia do kit",
     "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/guia/"
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formação LOOP-R Engenharia, curso 3 de 6 · <a href=\"https://eventos.ARCKHÉ AI/loop-r-engenharia/\">eventos.ARCKHÉ AI/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime\">ARCKHÉ-agent-runtime no GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formação LOOP-R Engenharia, curso 3 de 6 · <a href=\"https://eventos.ARCKHÉ AI/loop-r-engenharia/\">eventos.ARCKHÉ AI/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-loop-r-eng-multiagente-v72/">ARCKHÉ-agent-runtime no GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {
     "claude-codex": {
       "titulo": "Claude e Codex com o mesmo contexto",

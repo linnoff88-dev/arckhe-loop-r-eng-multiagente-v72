@@ -146,7 +146,7 @@
         {
           "rot": "Terminal · proyecto de entrenamiento del curso (una vez)",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime.git ~/treino-multi\ncd ~/treino-multi && git log -1 --format='%h %cs'   # testado em 5cb431b 2026-10-05"
+          "conteudo": "git clone https://github.com/linnoff88-dev/arckhe-loop-r-eng-multiagente-v72/ ~/treino-multi\ncd ~/treino-multi && git log -1 --format='%h %cs'   # testado em 5cb431b 2026-10-05"
         },
         {
           "rot": "decide.py · guárdalo en ~/treino-multi/",

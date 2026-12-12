@@ -205,7 +205,7 @@
       "links": [
         { "t": "Claude Code: Create custom subagents (doc oficial)", "href": "https://code.claude.com/docs/en/sub-agents", "icone": "arquivo" },
         { "t": "Anthropic: Effective context engineering for AI agents (29/09/2025)", "href": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents", "icone": "lupa" },
-        { "t": "O time de três papéis do kit (.claude/agents)", "href": "https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime/tree/main/.claude/agents", "icone": "robo" },
+        { "t": "O time de três papéis do kit (.claude/agents)", "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-multiagente-v72/", "icone": "robo" },
         { "t": "Curso 2 da formação: o custo de contexto numa sessão longa", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/arckhe-/", "icone": "seta" }
       ]
     }
